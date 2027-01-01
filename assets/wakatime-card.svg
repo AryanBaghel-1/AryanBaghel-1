@@ -72,11 +72,11 @@
 <text x="918" y="467" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="end">1h 03m</text>
 <text x="62" y="518" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">Last 30 Days Activity</text>
 <text x="918" y="518" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="end">UPDATED DAILY</text>
-<path d="M 62.0 615 L 62.0 615.0 L 91.5 612.2 L 121.0 538.4 L 150.6 615.0 L 180.1 615.0 L 209.6 588.6 L 239.1 615.0 L 268.6 615.0 L 298.1 615.0 L 327.7 615.0 L 357.2 615.0 L 386.7 615.0 L 416.2 572.9 L 445.7 615.0 L 475.2 615.0 L 504.8 615.0 L 534.3 615.0 L 563.8 576.3 L 593.3 615.0 L 622.8 612.9 L 652.3 590.0 L 681.9 574.7 L 711.4 614.6 L 740.9 577.4 L 770.4 576.1 L 799.9 551.9 L 829.4 591.0 L 859.0 595.2 L 888.5 535.0 L 918.0 573.2 L 918.0 615 Z" fill="url(#line)" opacity="0.10"/>
-<path d="M 62.0 615.0 L 91.5 612.2 L 121.0 538.4 L 150.6 615.0 L 180.1 615.0 L 209.6 588.6 L 239.1 615.0 L 268.6 615.0 L 298.1 615.0 L 327.7 615.0 L 357.2 615.0 L 386.7 615.0 L 416.2 572.9 L 445.7 615.0 L 475.2 615.0 L 504.8 615.0 L 534.3 615.0 L 563.8 576.3 L 593.3 615.0 L 622.8 612.9 L 652.3 590.0 L 681.9 574.7 L 711.4 614.6 L 740.9 577.4 L 770.4 576.1 L 799.9 551.9 L 829.4 591.0 L 859.0 595.2 L 888.5 535.0 L 918.0 573.2" fill="none" stroke="url(#line)"
+<path d="M 62.0 615 L 62.0 612.2 L 91.5 538.4 L 121.0 615.0 L 150.6 615.0 L 180.1 588.6 L 209.6 615.0 L 239.1 615.0 L 268.6 615.0 L 298.1 615.0 L 327.7 615.0 L 357.2 615.0 L 386.7 572.9 L 416.2 615.0 L 445.7 615.0 L 475.2 615.0 L 504.8 615.0 L 534.3 576.3 L 563.8 615.0 L 593.3 612.9 L 622.8 590.0 L 652.3 574.7 L 681.9 614.6 L 711.4 577.4 L 740.9 576.1 L 770.4 551.9 L 799.9 591.0 L 829.4 595.2 L 859.0 535.0 L 888.5 573.2 L 918.0 615.0 L 918.0 615 Z" fill="url(#line)" opacity="0.10"/>
+<path d="M 62.0 612.2 L 91.5 538.4 L 121.0 615.0 L 150.6 615.0 L 180.1 588.6 L 209.6 615.0 L 239.1 615.0 L 268.6 615.0 L 298.1 615.0 L 327.7 615.0 L 357.2 615.0 L 386.7 572.9 L 416.2 615.0 L 445.7 615.0 L 475.2 615.0 L 504.8 615.0 L 534.3 576.3 L 563.8 615.0 L 593.3 612.9 L 622.8 590.0 L 652.3 574.7 L 681.9 614.6 L 711.4 577.4 L 740.9 576.1 L 770.4 551.9 L 799.9 591.0 L 829.4 595.2 L 859.0 535.0 L 888.5 573.2 L 918.0 615.0" fill="none" stroke="url(#line)"
       stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="62" y1="615" x2="918" y2="615" stroke="#30363d"/>
-<text x="62" y="640" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400">02 Dec</text>
-<text x="918" y="640" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="end">31 Dec</text>
+<text x="62" y="640" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400">03 Dec</text>
+<text x="918" y="640" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="end">01 Jan</text>
 
 </svg>
